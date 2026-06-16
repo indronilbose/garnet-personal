@@ -257,6 +257,13 @@ function renderSection(section: any, index: number, latestInsights: any[]) {
             image={section.image?.url}
           />
           <CareerForm />
+          <IndustryCTA
+            backgroundImage="/home/jumbotron.webp"
+            mobileBackgroundImage="/home/jumbotron.webp"
+            title="In The Spotlight"
+            subtitle="As We Begin Our Journey, We Look Forward To Sharing Milestones, Announcements, And Media Features Here."
+            pt={false}
+          />
         </React.Fragment>
       );
     case "wisdom-earned-section":
