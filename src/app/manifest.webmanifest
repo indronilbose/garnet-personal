@@ -1,0 +1,12 @@
+{
+  "name": "Garnet Security",
+  "short_name": "Garnet",
+  "description": "Empower your business with Garnet Security. We provide advanced cyber security solutions, AI-powered threat intelligence, and secure digital transformation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040404",
+  "theme_color": "#ED1B24",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": []
+}

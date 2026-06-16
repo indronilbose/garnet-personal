@@ -1,0 +1,1409 @@
+﻿
+> assimilate-website@0.1.0 build
+> cross-env ANALYZE=true next build
+
+node.exe : The Next Bundle 
+Analyzer is not compatible 
+with Turbopack builds, no 
+report will be generated.
+At C:\Users\ASSIMILATE\AppD
+ata\Roaming\npm\npm.ps1:24 
+char:5
++     & "node$exe"  "$based
+ir/node_modules/npm/bin/npm
+-cli.js" $args
++     ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (The  
+   Next Bundle...l be ge   
+ nerated.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
+Consider trying the new 
+Turbopack analyzer via 
+`next 
+experimental-analyze`.
+
+See https://nextjs.org/docs
+/app/guides/package-bundlin
+g for more information
+
+To run this analysis pass 
+the `--webpack` flag to 
+`next build`
+ΓÜá `images.domains` is 
+deprecated in favor of 
+`images.remotePatterns`. 
+Please update 
+next.config.mjs to protect 
+your application from 
+malicious users.
+ΓÜá Invalid 
+next.config.mjs options 
+detected: 
+ΓÜá     Invalid input at 
+"experimental.cssChunking"
+ΓÜá     Expected boolean, 
+received string at 
+"experimental.cssChunking"
+ΓÜá     Invalid literal 
+value, expected "strict" 
+at 
+"experimental.cssChunking"
+ΓÜá     Unrecognized 
+key(s) in object: 
+'swcMinify'
+ΓÜá See more info here: htt
+ps://nextjs.org/docs/messag
+es/invalid-next-config
+Γû▓ Next.js 16.2.2 (Turbopack)
+- Experiments (use with caution):
+  ┬╖ cssChunking: "loose"
+  ┬╖ optimizePackageImports
+  ┬╖ webVitalsAttribution
+
+  Creating an optimized production build ...
+The Next Bundle Analyzer 
+is not compatible with 
+Turbopack builds, no 
+report will be generated.
+
+Consider trying the new 
+Turbopack analyzer via 
+`next 
+experimental-analyze`.
+
+See https://nextjs.org/docs
+/app/guides/package-bundlin
+g for more information
+
+To run this analysis pass 
+the `--webpack` flag to 
+`next build`
+
+> Build error occurred
+Error: Turbopack build 
+failed with 30 errors:
+./src/app/about-us/page.tsx
+:7:28
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 5 |[0m 
+...[32m'[0m
+  [90m 6 |[0m ...
+[31m[1m>[0m [90m 7 
+|[0m ... = dynamic(() => 
+[36mimport[0m([32m'@/comp
+onents/AboutUs/AboutUsCaseS
+tudies'[0m), { ssr: 
+[36mfalse[0m })
+  [90m   |[0m       [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^[0m
+  [90m 8 |[0m ... 
+dynamic(() => [36mimport[
+0m([32m'@/components/About
+Us/AboutUsJumboTron'[0m), 
+{ ssr: [36mfalse[0m })
+  [90m 9 |[0m ...
+  [90m10 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/about-us/page.tsx
+:8:26
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 6 |[0m ...
+  [90m 7 |[0m 
+...[33mies[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/About
+Us/AboutUsCaseStudies'[0m)
+, { ssr: [36mfalse[0m })
+[31m[1m>[0m [90m 8 
+|[0m ...[33mn[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/About
+Us/AboutUsJumboTron'[0m), 
+{ ssr: [36mfalse[0m })
+  [90m   |[0m        [31
+m[1m^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^[0m
+  [90m 9 |[0m ...
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:4:19
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m2 |[0m 
+...[33mazyLoadWrapper[0m 
+[36mfrom[0m [32m"@/compo
+nents/LazyLoadWrapper"[0m;
+  [90m3 |[0m 
+...[33meroSection[0m 
+[36mfrom[0m [32m"@/compo
+nents/Hero/HeroSection"[0m
+;
+[31m[1m>[0m [90m4 
+|[0m ...[33mmpanies[0m 
+= dynamic(() => [36mimport
+[0m([32m"@/components/Her
+o/Companies"[0m), { ssr: 
+[36mfalse[0m });
+  [90m  |[0m             
+ [31m[1m^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^[0
+m
+  [90m5 |[0m ...[33mtleT
+extIconPointerSection[0m 
+= dynamic(() => [36mimport
+[0m([32m"@/components/Tit
+leTextIconPointerSecti...[
+0m
+  [90m6 |[0m 
+...[33mrApproach[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/OurAp
+proach/OurApproach"[0m), 
+{ ssr: [36mfalse[0m });
+  [90m7 |[0m ...[33mrvic
+eAndSolutionMain[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Servi
+ceAndSolutions/ServiceAnd..
+.[0m
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:5:37
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m3 |[0m 
+...[32moSection"[0m;
+  [90m4 |[0m ...[32monen
+ts/Hero/Companies"[0m), { 
+ssr: [36mfalse[0m });
+[31m[1m>[0m [90m5 
+|[0m ... => [36mimport[0
+m([32m"@/components/TitleT
+extIconPointerSection/Title
+TextIconPointerSection"[0m
+), { ss...
+  [90m  |[0m    [31m[1m
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m6 |[0m ...[32mmpon
+ents/OurApproach/OurApproac
+h"[0m), { ssr: 
+[36mfalse[0m });
+  [90m7 |[0m ...[36mmpor
+t[0m([32m"@/components/Se
+rviceAndSolutions/ServiceAn
+dSolutionMain"[0m), { 
+ssr: [36mfalse[0m });
+  [90m8 |[0m ...[32mompo
+nents/TitleTextIconPointerS
+ection/Achievements"[0m), 
+{ ssr: [36mfalse[0m });
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:6:21
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m4 |[0m 
+...[33ms[0m = dynamic(() 
+=> [36mimport[0m([32m"@/
+components/Hero/Companies"
+[0m), { ssr: 
+[36mfalse[0m });
+  [90m5 |[0m ...[33mtIco
+nPointerSection[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Title
+TextIconPointerSection/Tit.
+..[0m
+[31m[1m>[0m [90m6 
+|[0m ...[33mach[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/OurAp
+proach/OurApproach"[0m), 
+{ ssr: [36mfalse[0m });
+  [90m  |[0m          [3
+1m[1m^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^[0m
+  [90m7 |[0m 
+...[33mndSolutionMain[0m 
+= dynamic(() => [36mimport
+[0m([32m"@/components/Ser
+viceAndSolutions/ServiceAnd
+Soluti...[0m
+  [90m8 |[0m 
+...[33ments[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Title
+TextIconPointerSection/Achi
+evements"[0m), { ...
+  [90m9 |[0m 
+...[33mn[0m = dynamic(() 
+=> [36mimport[0m([32m"@/
+components/Operation/Operat
+ionSection"[0m), { ssr: 
+[36mfalse[0m });
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:7:32
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 5 |[0m 
+...dynamic(() => [36mimpor
+t[0m([32m"@/components/Ti
+tleTextIconPointerSection/T
+itleTextIconPointerSect...
+[0m
+  [90m 6 |[0m ...[36mpor
+t[0m([32m"@/components/Ou
+rApproach/OurApproach"[0m)
+, { ssr: [36mfalse[0m });
+[31m[1m>[0m [90m 7 
+|[0m ...ic(() => [36mimpo
+rt[0m([32m"@/components/S
+erviceAndSolutions/ServiceA
+ndSolutionMain"[0m), { 
+ssr: [36mfals.[0m..
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m 8 |[0m ...[36mmpo
+rt[0m([32m"@/components/T
+itleTextIconPointerSection/
+Achievements"[0m), { ssr: 
+[36mfalse[0m });
+  [90m 9 |[0m ...[36mrt
+[0m([32m"@/components/Oper
+ation/OperationSection"[0m
+), { ssr: [36mfalse[0m 
+});
+  [90m10 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:8:22
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 6 |[0m ...ic(() 
+=> [36mimport[0m([32m"@/
+components/OurApproach/OurA
+pproach"[0m), { ssr: 
+[36mfalse[0m });
+  [90m 7 |[0m 
+...[33main[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Servi
+ceAndSolutions/ServiceAndSo
+lutionMain"[0m), ...
+[31m[1m>[0m [90m 8 
+|[0m ...mic(() => [36mimp
+ort[0m([32m"@/components/
+TitleTextIconPointerSection
+/Achievements"[0m), { 
+ssr: [36mfalse[0m...
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m 9 |[0m ...(() => 
+[36mimport[0m([32m"@/comp
+onents/Operation/OperationS
+ection"[0m), { ssr: 
+[36mfalse[0m });
+  [90m10 |[0m ...
+  [90m11 |[0m ... 
+dynamic(() => [36mimport[
+0m([32m"@/components/Staff
+Augmentation/StaffAugmentat
+ion"[0m), { ssr: 
+[36mfalse[0m...
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:9:19
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m 
+...[33mdSolutionMain[0m 
+= dynamic(() => [36mimport
+[0m([32m"@/components/Ser
+viceAndSolutions/ServiceAnd
+Soluti...[0m
+  [90m 8 |[0m 
+...[33mnts[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Title
+TextIconPointerSection/Achi
+evements"[0m), { ...
+[31m[1m>[0m [90m 9 
+|[0m ... = dynamic(() => 
+[36mimport[0m([32m"@/comp
+onents/Operation/OperationS
+ection"[0m), { ssr: 
+[36mfalse[0m });
+  [90m   |[0m       [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m 
+...[33mentation[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Staff
+Augmentation/StaffAugmentat
+ion"[0m), { ...
+  [90m12 |[0m 
+...[33mRecognition[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Recog
+nition/AwardsAndRecognition
+"[0m), { ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:11:27
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 9 |[0m ...) => [3
+6mimport[0m([32m"@/compon
+ents/Operation/OperationSec
+tion"[0m), { ssr: 
+[36mfalse[0m });
+  [90m10 |[0m ...
+[31m[1m>[0m [90m11 
+|[0m ...ynamic(() => [36m
+import[0m([32m"@/componen
+ts/StaffAugmentation/StaffA
+ugmentation"[0m), { ssr: 
+[36mfalse[0m });
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^[0m
+  [90m12 |[0m ...= 
+dynamic(() => [36mimport[
+0m([32m"@/components/Recog
+nition/AwardsAndRecognition
+"[0m), { ssr: 
+[36mfalse[0m });
+  [90m13 |[0m ...c(() => 
+[36mimport[0m([32m"@/com
+ponents/FutureWork/FutureOf
+Work"[0m), { ssr: 
+[36mfalse[0m });
+  [90m14 |[0m ...(() => 
+[36mimport[0m([32m"@/comp
+onents/CaseStudies/CaseStud
+ies"[0m), { ssr: 
+[36mfalse[0m });
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:12:30
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m10 |[0m ...
+  [90m11 |[0m ...amic(() 
+=> [36mimport[0m([32m"@/
+components/StaffAugmentatio
+n/StaffAugmentation"[0m), 
+{ ssr: [36mfalse[0m });
+[31m[1m>[0m [90m12 
+|[0m ...dynamic(() => [36
+mimport[0m([32m"@/compone
+nts/Recognition/AwardsAndRe
+cognition"[0m), { ssr: 
+[36mfalse[0m });
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^[0m
+  [90m13 |[0m ...() => [
+36mimport[0m([32m"@/compo
+nents/FutureWork/FutureOfWo
+rk"[0m), { ssr: 
+[36mfalse[0m });
+  [90m14 |[0m ...) => [3
+6mimport[0m([32m"@/compon
+ents/CaseStudies/CaseStudie
+s"[0m), { ssr: 
+[36mfalse[0m });
+  [90m15 |[0m ...> [36mi
+mport[0m([32m"@/component
+s/BlogPage/BlogPage"[0m), 
+{ ssr: [36mfalse[0m });
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:13:22
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m11 |[0m 
+...[33mntation[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Staff
+Augmentation/StaffAugmentat
+ion"[0m), { s...
+  [90m12 |[0m 
+...[33mecognition[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Recog
+nition/AwardsAndRecognition
+"[0m), { s...
+[31m[1m>[0m [90m13 
+|[0m ...[33mrk[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Futur
+eWork/FutureOfWork"[0m), 
+{ ssr: [36mfalse[0m });
+  [90m   |[0m         [3
+1m[1m^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^[0m
+  [90m14 |[0m 
+...[33ms[0m = dynamic(() 
+=> [36mimport[0m([32m"@/
+components/CaseStudies/Case
+Studies"[0m), { ssr: 
+[36mfalse[0m });
+  [90m15 |[0m ... 
+dynamic(() => [36mimport[
+0m([32m"@/components/BlogP
+age/BlogPage"[0m), { ssr: 
+[36mfalse[0m });
+  [90m16 |[0m 
+...[33mls[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Testi
+monials/Testimonials"[0m),
+ { ssr: [36mfalse[0m });
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:14:21
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m12 |[0m 
+...[33mRecognition[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Recog
+nition/AwardsAndRecognition
+"[0m), { ...
+  [90m13 |[0m 
+...[33mork[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Futur
+eWork/FutureOfWork"[0m), 
+{ ssr: [36mfalse[0m });
+[31m[1m>[0m [90m14 
+|[0m ...[33mes[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/CaseS
+tudies/CaseStudies"[0m), 
+{ ssr: [36mfalse[0m });
+  [90m   |[0m         [3
+1m[1m^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^[0m
+  [90m15 |[0m ...= 
+dynamic(() => [36mimport[
+0m([32m"@/components/BlogP
+age/BlogPage"[0m), { ssr: 
+[36mfalse[0m });
+  [90m16 |[0m 
+...[33mals[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Testi
+monials/Testimonials"[0m),
+ { ssr: [36mfalse[0m });
+  [90m17 |[0m 
+...[33mSection[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/IdeaS
+ection/GotAnIdeaSection"[0
+m), { ssr: [36mfal..[0m.
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:15:18
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m13 |[0m 
+...[33mureOfWork[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Futur
+eWork/FutureOfWork"[0m), 
+{ ssr: [36mfalse[0m });
+  [90m14 |[0m 
+...[33meStudies[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/CaseS
+tudies/CaseStudies"[0m), 
+{ ssr: [36mfalse[0m });
+[31m[1m>[0m [90m15 
+|[0m ...[33mgPage[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/BlogP
+age/BlogPage"[0m), { ssr: 
+[36mfalse[0m });
+  [90m   |[0m            
+[31m[1m^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+  [90m16 |[0m 
+...[33mtimonials[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Testi
+monials/Testimonials"[0m),
+ { ssr: [36mfals.[0m..
+  [90m17 |[0m 
+...[33mAnIdeaSection[0m 
+= dynamic(() => [36mimport
+[0m([32m"@/components/Ide
+aSection/GotAnIdeaSection"
+[0m), { ss...
+  [90m18 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:16:22
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m14 |[0m ... = 
+dynamic(() => [36mimport[
+0m([32m"@/components/CaseS
+tudies/CaseStudies"[0m), 
+{ ssr: [36mfalse[0m });
+  [90m15 |[0m 
+...dynamic(() => [36mimpor
+t[0m([32m"@/components/Bl
+ogPage/BlogPage"[0m), { 
+ssr: [36mfalse[0m });
+[31m[1m>[0m [90m16 
+|[0m ...[33ms[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/Testi
+monials/Testimonials"[0m),
+ { ssr: [36mfalse[0m });
+  [90m   |[0m        [31
+m[1m^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^[0m
+  [90m17 |[0m 
+...[33mction[0m = 
+dynamic(() => [36mimport[
+0m([32m"@/components/IdeaS
+ection/GotAnIdeaSection"[0
+m), { ssr: 
+[36mfalse[0m...
+  [90m18 |[0m ...
+  [90m19 |[0m 
+...[36mnction[0m 
+[33mHome[0m() {
+
+Ecmascript file had an 
+error
+
+
+./src/app/page.tsx:17:26
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m15 |[0m ...c(() => 
+[36mimport[0m([32m"@/com
+ponents/BlogPage/BlogPage"
+[0m), { ssr: 
+[36mfalse[0m });
+  [90m16 |[0m 
+...namic(() => [36mimport
+[0m([32m"@/components/Test
+imonials/Testimonials"[0m)
+, { ssr: [36mfalse[0m });
+[31m[1m>[0m [90m17 
+|[0m ...= dynamic(() => [
+36mimport[0m([32m"@/compo
+nents/IdeaSection/GotAnIdea
+Section"[0m), { ssr: 
+[36mfalse[0m });
+  [90m   |[0m      [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^[0m
+  [90m18 |[0m ...
+  [90m19 |[0m ... 
+[33mHome[0m() {
+  [90m20 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/distribu
+tion-management/page.tsx:11
+:30
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 9 |[0m ...[32ms/D
+istributionManagementPage/D
+msFaqSection"[0m;
+  [90m10 |[0m ...
+[31m[1m>[0m [90m11 
+|[0m ...)=>[36mimport[0m
+([32m"../../../components/
+DistributionManagementPage/
+DistributionFeatures"[0m),
+{ssr :.[36m..[0m
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+  [90m14 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/erp-manu
+facture/page.tsx:17:27
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m15 |[0m ... => [36
+mimport[0m([32m"@/compone
+nts/ErpManufacturing/ErpFro
+m"[0m));
+  [90m16 |[0m ...
+[31m[1m>[0m [90m17 
+|[0m ...dynamic(() => [36
+mimport[0m([32m"../../../
+components/ErpPage/ErpSucce
+ssStories"[0m), { ssr: 
+[36mfalse[0m })
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^[0m
+  [90m18 |[0m ...
+  [90m19 |[0m ...
+  [90m20 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/erp-solu
+tions/page.tsx:9:27
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m 
+...[32mt/dynamic"[0m;
+  [90m 8 |[0m ...
+[31m[1m>[0m [90m 9 
+|[0m ...= dynamic(()=>[36
+mimport[0m([32m"../../../
+components/ErpPage/ErpSucce
+ssStories"[0m),{ssr : 
+[36mfalse[0m})
+  [90m   |[0m      [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/healthca
+re-management/page.tsx:9:28
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m 
+...[32mamic"[0m;
+  [90m 8 |[0m ...
+[31m[1m>[0m [90m 9 
+|[0m ...namic(()=>[36mimp
+ort[0m([32m"../../../comp
+onents/HealthCarePage/Healt
+hCareFeatures"[0m),{ssr : 
+[36mfalse[0m})
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/hrms-sol
+utions/page.tsx:10:29
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 8 |[0m ...[32m@/c
+omponents/Hrms/HrmsBenifits
+Component'[0m
+  [90m 9 |[0m ...
+[31m[1m>[0m [90m10 
+|[0m ...(()=>[36mimport[
+0m([32m"../../../component
+s/Hrms/CuttingEdgeFeatures/
+CuttingEdgeFeatures"[0m),{
+ssr : [36m...[0m
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/real-est
+ate-management/page.tsx:9:2
+9
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m ...
+  [90m 8 |[0m ...
+[31m[1m>[0m [90m 9 
+|[0m ...namic(()=>[36mimp
+ort[0m([32m"../../../comp
+onents/RealEstatePage/RealE
+stateOperation"[0m),{ssr 
+: [36mfalse[0m})
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:6:26
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m4 |[0m 
+...[32mext/dynamic'[0m
+  [90m5 |[0m ...
+[31m[1m>[0m [90m6 
+|[0m ... = dynamic(() => 
+[36mimport[0m([32m'@/comp
+onents/ServicePage/Accordio
+nSection'[0m), { ssr: 
+[36mfalse[0m })
+  [90m  |[0m       [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^[0m
+  [90m7 |[0m ...amic(() 
+=> [36mimport[0m([32m'@/
+components/ServicePage/GetI
+nTouch'[0m), { ssr: 
+[36mfalse[0m })
+  [90m8 |[0m 
+...[33mformBusiness[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/ServicePageTransform
+Busine...[0m
+  [90m9 |[0m ... = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/TechStackSection/Tec
+hStackSection'[0m), {...
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:7:20
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 5 |[0m ...
+  [90m 6 |[0m 
+...[33mnSection[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/AccordionSection'[0
+m), { ssr: [36mfa...[0m
+[31m[1m>[0m [90m 7 
+|[0m ...[33mch[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/GetInTouch'[0m), { 
+ssr: [36mfalse[0m })
+  [90m   |[0m         [3
+1m[1m^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^[0m
+  [90m 8 |[0m ...[33mage
+TransformBusiness[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/ServicePageTransf...
+[0m
+  [90m 9 |[0m 
+...[33mkSection[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/TechStackSection/Tec
+hStackSec...[0m
+  [90m10 |[0m 
+...[33mmBusiness[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/TransformBusiness'[
+0m), { ssr: [36m...[0m
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:8:38
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 6 |[0m ...[36mpor
+t[0m([32m'@/components/Se
+rvicePage/AccordionSection'
+[0m), { ssr: 
+[36mfalse[0m })
+  [90m 7 |[0m ...[32m@/c
+omponents/ServicePage/GetIn
+Touch'[0m), { ssr: 
+[36mfalse[0m })
+[31m[1m>[0m [90m 8 
+|[0m ...mic(() => [36mimp
+ort[0m([32m'@/components/
+ServicePage/ServicePageTran
+sformBusiness'[0m), { 
+ssr: [36mfalse[0m })
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m 9 |[0m ...[36mpor
+t[0m([32m'@/components/Se
+rvicePage/TechStackSection/
+TechStackSection'[0m), { 
+ssr: [36mfalse[0m })
+  [90m10 |[0m ...[36mmpo
+rt[0m([32m'@/components/S
+ervicePage/TransformBusines
+s'[0m), { ssr: 
+[36mfalse[0m })
+  [90m11 |[0m ...[32mmpo
+nents/ServicePage/Vision'[
+0m), { ssr: [36mfalse[0m 
+})
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:9:26
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m ...> [36mi
+mport[0m([32m'@/component
+s/ServicePage/GetInTouch'[
+0m), { ssr: [36mfalse[0m 
+})
+  [90m 8 |[0m 
+...[33mess[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/ServicePageTransform
+Business'[0m), { ...
+[31m[1m>[0m [90m 9 
+|[0m ...c(() => [36mimpor
+t[0m([32m'@/components/Se
+rvicePage/TechStackSection/
+TechStackSection'[0m), { 
+ssr: [36mfa...[0m
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m10 |[0m ...ic(() 
+=> [36mimport[0m([32m'@/
+components/ServicePage/Tran
+sformBusiness'[0m), { 
+ssr: [36mfalse[0m })
+  [90m11 |[0m ...[36mpor
+t[0m([32m'@/components/Se
+rvicePage/Vision'[0m), { 
+ssr: [36mfalse[0m })
+  [90m12 |[0m ...=> [36m
+import[0m([32m'@/componen
+ts/ServicePage/WhyChooseUs'
+[0m), { ssr: 
+[36mfalse[0m })
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:10:27
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 8 |[0m 
+...[33mrmBusiness[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/ServicePageTransform
+Busines..[0m.
+  [90m 9 |[0m ... 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/TechStackSection/Tec
+hStackSection'[0m), { ...
+[31m[1m>[0m [90m10 
+|[0m ...= dynamic(() => [
+36mimport[0m([32m'@/compo
+nents/ServicePage/Transform
+Business'[0m), { ssr: 
+[36mfalse[0m })
+  [90m   |[0m      [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^[0m
+  [90m11 |[0m ...) => [3
+6mimport[0m([32m'@/compon
+ents/ServicePage/Vision'[0
+m), { ssr: [36mfalse[0m 
+})
+  [90m12 |[0m ...mic(() 
+=> [36mimport[0m([32m'@/
+components/ServicePage/WhyC
+hooseUs'[0m), { ssr: 
+[36mfalse[0m })
+  [90m13 |[0m ...amic(() 
+=> [36mimport[0m([32m'@/
+components/Testimonials/Tes
+timonials'[0m), { ssr: 
+[36mfalse[0m })
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:11:16
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 9 |[0m 
+...[33mchStackSection[0m 
+= dynamic(() => [36mimport
+[0m([32m'@/components/Ser
+vicePage/TechStackSection/T
+echSt...[0m
+  [90m10 |[0m ...[33mans
+formBusiness[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/TransformBusiness'[
+0m), {...
+[31m[1m>[0m [90m11 
+|[0m ...[33msion[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/Vision'[0m), { 
+ssr: [36mfalse[0m })
+  [90m   |[0m           
+[31m[1m^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0m
+  [90m12 |[0m 
+...[33myChooseUs[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/WhyChooseUs'[0m), 
+{ ssr: [36mfalse[0m })
+  [90m13 |[0m 
+...[33mstimonials[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Testi
+monials/Testimonials'[0m),
+ { ssr: [36mfal..[0m.
+  [90m14 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:12:21
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m10 |[0m 
+...[33mBusiness[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/TransformBusiness'[
+0m), { ssr: [36mf...[0m
+  [90m11 |[0m 
+...dynamic(() => [36mimpor
+t[0m([32m'@/components/Se
+rvicePage/Vision'[0m), { 
+ssr: [36mfalse[0m })
+[31m[1m>[0m [90m12 
+|[0m ...[33mUs[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/WhyChooseUs'[0m), 
+{ ssr: [36mfalse[0m })
+  [90m   |[0m         [3
+1m[1m^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^[0m
+  [90m13 |[0m 
+...[33mals[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Testi
+monials/Testimonials'[0m),
+ { ssr: [36mfalse[0m })
+  [90m14 |[0m ...
+  [90m15 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/services/page.tsx
+:13:22
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m11 |[0m 
+...namic(() => [36mimport
+[0m([32m'@/components/Serv
+icePage/Vision'[0m), { 
+ssr: [36mfalse[0m })
+  [90m12 |[0m ... = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Servi
+cePage/WhyChooseUs'[0m), 
+{ ssr: [36mfalse[0m })
+[31m[1m>[0m [90m13 
+|[0m ...[33ms[0m = 
+dynamic(() => [36mimport[
+0m([32m'@/components/Testi
+monials/Testimonials'[0m),
+ { ssr: [36mfalse[0m })
+  [90m   |[0m        [31
+m[1m^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^[0m
+  [90m14 |[0m ...
+  [90m15 |[0m ...
+  [90m16 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/components/IdeaSectio
+n/GotAnIdeaSection.tsx:7:16
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 5 |[0m 
+[36mimport[0m dynamic 
+[36mfrom[0m 
+[32m"next/dynamic"[0m;
+  [90m 6 |[0m
+[31m[1m>[0m [90m 7 
+|[0m [36mconst[0m 
+[33mButton[0m = dynamic(
+  [90m   |[0m            
+    [31m[1m^^^^^^^[0m
+[31m[1m>[0m [90m 8 
+|[0m   () => [36mimport[
+0m([32m"../Button/Button"
+[0m),
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^[0m
+[31m[1m>[0m [90m 9 
+|[0m   {
+  [90m   |[0m 
+[31m[1m^^^[0m
+[31m[1m>[0m [90m10 
+|[0m     ssr: 
+[36mfalse[0m,
+  [90m   |[0m [31m[1m^^
+^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m11 
+|[0m   }
+  [90m   |[0m 
+[31m[1m^^^[0m
+[31m[1m>[0m [90m12 
+|[0m );
+  [90m   |[0m 
+[31m[1m^[0m
+  [90m13 |[0m
+  [90m14 |[0m 
+[36mtype[0m 
+[33mProps[0m = {};
+  [90m15 |[0m
+
+Ecmascript file had an 
+error
+
+Import trace:
+  Server Component:
+    ./src/components/IdeaSe
+ction/GotAnIdeaSection.tsx
+    ./src/app/page.tsx
+
+
+    at <unknown> (./src/app
+/about-us/page.tsx:7:28)
+    at <unknown> (./src/app
+/about-us/page.tsx:8:26)
+    at <unknown> 
+(./src/app/page.tsx:4:19)
+    at <unknown> 
+(./src/app/page.tsx:5:37)
+    at <unknown> 
+(./src/app/page.tsx:6:21)
+    at <unknown> 
+(./src/app/page.tsx:7:32)
+    at <unknown> 
+(./src/app/page.tsx:8:22)
+    at <unknown> 
+(./src/app/page.tsx:9:19)
+    at <unknown> 
+(./src/app/page.tsx:11:27)
+    at <unknown> 
+(./src/app/page.tsx:12:30)
+    at <unknown> 
+(./src/app/page.tsx:13:22)
+    at <unknown> 
+(./src/app/page.tsx:14:21)
+    at <unknown> 
+(./src/app/page.tsx:15:18)
+    at <unknown> 
+(./src/app/page.tsx:16:22)
+    at <unknown> 
+(./src/app/page.tsx:17:26)
+    at <unknown> (./src/app
+/products/distribution-mana
+gement/page.tsx:11:30)
+    at <unknown> (./src/app
+/products/erp-manufacture/p
+age.tsx:17:27)
+    at <unknown> (./src/app
+/products/erp-solutions/pag
+e.tsx:9:27)
+    at <unknown> (./src/app
+/products/healthcare-manage
+ment/page.tsx:9:28)
+    at <unknown> (./src/app
+/products/hrms-solutions/pa
+ge.tsx:10:29)
+    at <unknown> (./src/app
+/products/real-estate-manag
+ement/page.tsx:9:29)
+    at <unknown> (./src/app
+/services/page.tsx:6:26)
+    at <unknown> (./src/app
+/services/page.tsx:7:20)
+    at <unknown> (./src/app
+/services/page.tsx:8:38)
+    at <unknown> (./src/app
+/services/page.tsx:9:26)
+    at <unknown> (./src/app
+/services/page.tsx:10:27)
+    at <unknown> (./src/app
+/services/page.tsx:11:16)
+    at <unknown> (./src/app
+/services/page.tsx:12:21)
+    at <unknown> (./src/app
+/services/page.tsx:13:22)
+    at <unknown> (./src/com
+ponents/IdeaSection/GotAnId
+eaSection.tsx:7:16)

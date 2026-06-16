@@ -1,0 +1,234 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Global body font ────────────────────────────────────────────────────── */
+body {
+  font-family: var(--font-helvetica-neue), Helvetica, Arial, sans-serif;
+  /* letter-spacing: -0.02em; */
+}
+
+/* =============================================
+   GARNET DESIGN TOKENS
+   ============================================= */
+:root {
+  /* Brand Colors */
+  --color-primary: #ED1B24;
+  --color-primary-dark: #B81D23;
+  --color-background: #040404;
+  --color-surface: #FAFAFA;
+  --color-text-muted: #6F6F6F;
+  --color-text-secondary: #3B3A3A;
+  --color-white: #FFFFFF;
+  --color-border: #DADADA;
+  --color-border-dark: rgba(255, 255, 255, 0.18);
+
+  /* Brand Gradients */
+  --gradient-hero: radial-gradient(73.47% 94.63% at 92.27% 0%, #ED1B24 0%, #040404 100%);
+  --gradient-banner: radial-gradient(55.96% 278.8% at 37.85% 50%, #ED1B24 0%, #040404 100%);
+  --gradient-card: radial-gradient(84.74% 92.34% at 37.85% 50%, #ED1B24 0%, #040404 100%);
+  --gradient-footer: radial-gradient(82.75% 47.93% at 30.97% -23.74%, #ED1B24 0%, #040404 100%);
+  --gradient-cta: radial-gradient(84.74% 92.34% at 37.85% 50%, #ED1B24 0%, #040404 100%);
+}
+
+/* Garnet-specific global styles scoped to home page sections */
+.garnet-page {
+  font-family: var(--font-helvetica-neue), Helvetica, Arial, sans-serif;
+  letter-spacing: -0.02em;
+  background-color: var(--color-white);
+}
+
+/* .garnet-page * {
+  letter-spacing: -0.05em;
+} */
+
+.garnet-page h1,
+.garnet-page h2,
+.garnet-page h3,
+.garnet-page h4,
+.garnet-page h5,
+.garnet-page h6 {
+  font-family: var(--font-helvetica-neue), Helvetica, Arial, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+
+
+.custom-dot-list-style {
+  @apply flex justify-center mt-4;
+}
+
+.custom-dot-list-style li {
+  @apply mx-1;
+  /* Adjust spacing between dots */
+}
+
+.custom-dot-list-style button {
+  @apply w-5 h-5 rounded-full bg-[#6295EF] border-none;
+  /* Default dot color */
+}
+
+.custom-dot-list-style .react-multi-carousel-dot--active button {
+  @apply bg-[#134CB3];
+  /* Active dot color */
+}
+
+.carousel-container {
+  @apply relative
+}
+
+.carousel-container::before,
+.carousel-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 150px;
+  height: 230px;
+  z-index: 2;
+}
+
+.carousel-container::before {
+  left: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.8), transparent);
+}
+
+.carousel-container::after {
+  right: 0;
+  background: linear-gradient(to left, rgba(0, 0, 0, 0.8), transparent);
+}
+
+
+
+.accordion-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 1rem;
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.accordion-button::after {
+  content: '';
+  display: inline-block;
+  margin-left: auto;
+  transition: transform 0.2s ease-in-out;
+  width: 1rem;
+  height: 1rem;
+  background-size: contain;
+}
+
+.custom-list {
+  list-style-type: disc;
+}
+
+.custom-list li::marker {
+  color: orange;
+  font-size: 1.4rem;
+}
+
+
+
+
+
+/* Scale in animation for chat widget */
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-scale-in {
+  animation: scale-in 0.2s ease-out;
+}
+
+/* Slow bounce animation for chat button */
+@keyframes bounce-slow {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+/* Enhanced ping animation */
+@keyframes ping-enhanced {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  75%,
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-ping {
+  animation: ping-enhanced 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* Hide scrollbar globally but keep functionality */
+/* For Webkit-based browsers (Chrome, Safari and Opera) */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* For IE, Edge and Firefox */
+html, body {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+  overflow-x: clip;
+  width: 100%;
+}
+
+/* Custom Scrollbar for specific containers */
+.custom-scrollbar::-webkit-scrollbar {
+  display: block;
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #ED1B24;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #B81D23;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #ED1B24 #f1f1f1;
+}
+
+/* ── Legal Page Scroll Spacing ── */
+.garnet-page section[id^="p"],
+.garnet-page section[id^="s"] {
+  scroll-margin-top: 120px;
+}

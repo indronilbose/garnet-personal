@@ -1,0 +1,434 @@
+﻿
+> assimilate-website@0.1.0 build
+> cross-env ANALYZE=true next build
+
+node.exe : The Next Bundle 
+Analyzer is not compatible 
+with Turbopack builds, no 
+report will be generated.
+At C:\Users\ASSIMILATE\AppD
+ata\Roaming\npm\npm.ps1:24 
+char:5
++     & "node$exe"  "$based
+ir/node_modules/npm/bin/npm
+-cli.js" $args
++     ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (The  
+   Next Bundle...l be ge   
+ nerated.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
+Consider trying the new 
+Turbopack analyzer via 
+`next 
+experimental-analyze`.
+
+See https://nextjs.org/docs
+/app/guides/package-bundlin
+g for more information
+
+To run this analysis pass 
+the `--webpack` flag to 
+`next build`
+ΓÜá `images.domains` is 
+deprecated in favor of 
+`images.remotePatterns`. 
+Please update 
+next.config.mjs to protect 
+your application from 
+malicious users.
+ΓÜá Invalid 
+next.config.mjs options 
+detected: 
+ΓÜá     Invalid input at 
+"experimental.cssChunking"
+ΓÜá     Expected boolean, 
+received string at 
+"experimental.cssChunking"
+ΓÜá     Invalid literal 
+value, expected "strict" 
+at 
+"experimental.cssChunking"
+ΓÜá     Unrecognized 
+key(s) in object: 
+'swcMinify'
+ΓÜá See more info here: htt
+ps://nextjs.org/docs/messag
+es/invalid-next-config
+Γû▓ Next.js 16.2.2 (Turbopack)
+- Experiments (use with caution):
+  ┬╖ cssChunking: "loose"
+  ┬╖ optimizePackageImports
+  ┬╖ webVitalsAttribution
+
+  Creating an optimized production build ...
+The Next Bundle Analyzer 
+is not compatible with 
+Turbopack builds, no 
+report will be generated.
+
+Consider trying the new 
+Turbopack analyzer via 
+`next 
+experimental-analyze`.
+
+See https://nextjs.org/docs
+/app/guides/package-bundlin
+g for more information
+
+To run this analysis pass 
+the `--webpack` flag to 
+`next build`
+
+> Build error occurred
+Error: Turbopack build 
+failed with 8 errors:
+./src/app/about-us/page.tsx
+:13:14
+You are attempting to 
+export "metadata" from a 
+component marked with "use 
+client", which is 
+disallowed. "metadata" 
+must be resolved on the 
+server before the page 
+component is rendered. 
+Keep your page as a Server 
+Component and move Client 
+Component logic to a 
+separate file. Read more: h
+ttps://nextjs.org/docs/app/
+api-reference/functions/gen
+erate-metadata#why-generate
+metadata-is-server-componen
+t-only
+  [90m11 |[0m 
+[36mtype[0m 
+[33mProps[0m = {}
+  [90m12 |[0m
+[31m[1m>[0m [90m13 
+|[0m [36mexport[0m 
+[36mconst[0m metadata: 
+[33mMetadata[0m = {
+  [90m   |[0m            
+  [31m[1m^^^^^^^^[0m
+  [90m14 |[0m   title:
+  [90m15 |[0m     
+[32m"About Assimilate 
+Technologies | Leading IT 
+Solutions Provider"[0m,
+  [90m16 |[0m   
+description:
+
+Ecmascript file had an 
+error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/about-us/page
+.tsx [Client Component 
+Browser]
+    ./src/app/about-us/page
+.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/about-us/page
+.tsx [Client Component SSR]
+    ./src/app/about-us/page
+.tsx [Server Component]
+
+
+./src/app/products/erp-manu
+facture/page.tsx:22:14
+You are attempting to 
+export "metadata" from a 
+component marked with "use 
+client", which is 
+disallowed. "metadata" 
+must be resolved on the 
+server before the page 
+component is rendered. 
+Keep your page as a Server 
+Component and move Client 
+Component logic to a 
+separate file. Read more: h
+ttps://nextjs.org/docs/app/
+api-reference/functions/gen
+erate-metadata#why-generate
+metadata-is-server-componen
+t-only
+  [90m20 |[0m 
+[36mtype[0m 
+[33mProps[0m = {};
+  [90m21 |[0m
+[31m[1m>[0m [90m22 
+|[0m [36mexport[0m 
+[36mconst[0m metadata: 
+[33mMetadata[0m = {
+  [90m   |[0m            
+  [31m[1m^^^^^^^^[0m
+  [90m23 |[0m   title: 
+[32m"ERP Solutions | 
+Optimize Your Business 
+with ERP Next"[0m,
+  [90m24 |[0m   
+description:
+  [90m25 |[0m     
+[32m"Revolutionize your 
+business with Assimilate 
+Technologies' ERP 
+solutions. Our ERP 
+Next...[0m
+
+Ecmascript file had an 
+error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/products/erp-
+manufacture/page.tsx 
+[Client Component Browser]
+    ./src/app/products/erp-
+manufacture/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./src/app/products/erp-
+manufacture/page.tsx 
+[Client Component SSR]
+    ./src/app/products/erp-
+manufacture/page.tsx 
+[Server Component]
+
+
+./src/app/services/page.tsx
+:19:14
+You are attempting to 
+export "metadata" from a 
+component marked with "use 
+client", which is 
+disallowed. "metadata" 
+must be resolved on the 
+server before the page 
+component is rendered. 
+Keep your page as a Server 
+Component and move Client 
+Component logic to a 
+separate file. Read more: h
+ttps://nextjs.org/docs/app/
+api-reference/functions/gen
+erate-metadata#why-generate
+metadata-is-server-componen
+t-only
+  [90m17 |[0m 
+[36mtype[0m 
+[33mProps[0m = {}
+  [90m18 |[0m
+[31m[1m>[0m [90m19 
+|[0m [36mexport[0m 
+[36mconst[0m metadata: 
+[33mMetadata[0m = {
+  [90m   |[0m            
+  [31m[1m^^^^^^^^[0m
+  [90m20 |[0m   title:
+  [90m21 |[0m     
+[32m"Innovative Tech 
+Solutions | Services by 
+Assimilate"[0m,
+  [90m22 |[0m   
+description:
+
+Ecmascript file had an 
+error
+
+Import traces:
+  Client Component Browser:
+    ./src/app/services/page
+.tsx [Client Component 
+Browser]
+    ./src/app/services/page
+.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/services/page
+.tsx [Client Component SSR]
+    ./src/app/services/page
+.tsx [Server Component]
+
+
+./src/app/products/distribu
+tion-management/page.tsx:11
+:30
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 9 |[0m ...[32ms/D
+istributionManagementPage/D
+msFaqSection"[0m;
+  [90m10 |[0m ...
+[31m[1m>[0m [90m11 
+|[0m ...)=>[36mimport[0m
+([32m"../../../components/
+DistributionManagementPage/
+DistributionFeatures"[0m),
+{ssr :.[36m..[0m
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+  [90m14 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/erp-solu
+tions/page.tsx:9:27
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m 
+...[32mt/dynamic"[0m;
+  [90m 8 |[0m ...
+[31m[1m>[0m [90m 9 
+|[0m ...= dynamic(()=>[36
+mimport[0m([32m"../../../
+components/ErpPage/ErpSucce
+ssStories"[0m),{ssr : 
+[36mfalse[0m})
+  [90m   |[0m      [31m
+[1m^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/healthca
+re-management/page.tsx:9:28
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m 
+...[32mamic"[0m;
+  [90m 8 |[0m ...
+[31m[1m>[0m [90m 9 
+|[0m ...namic(()=>[36mimp
+ort[0m([32m"../../../comp
+onents/HealthCarePage/Healt
+hCareFeatures"[0m),{ssr : 
+[36mfalse[0m})
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/hrms-sol
+utions/page.tsx:10:29
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 8 |[0m ...[32m@/c
+omponents/Hrms/HrmsBenifits
+Component'[0m
+  [90m 9 |[0m ...
+[31m[1m>[0m [90m10 
+|[0m ...(()=>[36mimport[
+0m([32m"../../../component
+s/Hrms/CuttingEdgeFeatures/
+CuttingEdgeFeatures"[0m),{
+ssr : [36m...[0m
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+./src/app/products/real-est
+ate-management/page.tsx:9:2
+9
+`ssr: false` is not 
+allowed with 
+`next/dynamic` in Server 
+Components. Please move it 
+into a Client Component.
+  [90m 7 |[0m ...
+  [90m 8 |[0m ...
+[31m[1m>[0m [90m 9 
+|[0m ...namic(()=>[36mimp
+ort[0m([32m"../../../comp
+onents/RealEstatePage/RealE
+stateOperation"[0m),{ssr 
+: [36mfalse[0m})
+  [90m   |[0m    [31m[1
+m^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^[0m
+  [90m10 |[0m ...
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+
+Ecmascript file had an 
+error
+
+
+    at <unknown> (./src/app
+/about-us/page.tsx:13:14)
+    at <unknown> (./src/app
+/products/erp-manufacture/p
+age.tsx:22:14)
+    at <unknown> (./src/app
+/services/page.tsx:19:14)
+    at <unknown> (./src/app
+/products/distribution-mana
+gement/page.tsx:11:30)
+    at <unknown> (./src/app
+/products/erp-solutions/pag
+e.tsx:9:27)
+    at <unknown> (./src/app
+/products/healthcare-manage
+ment/page.tsx:9:28)
+    at <unknown> (./src/app
+/products/hrms-solutions/pa
+ge.tsx:10:29)
+    at <unknown> (./src/app
+/products/real-estate-manag
+ement/page.tsx:9:29)

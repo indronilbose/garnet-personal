@@ -1,0 +1,123 @@
+﻿
+> assimilate-website@0.1.0 build
+> cross-env ANALYZE=true next build
+
+node.exe : The Next Bundle 
+Analyzer is not compatible 
+with Turbopack builds, no 
+report will be generated.
+At C:\Users\ASSIMILATE\AppD
+ata\Roaming\npm\npm.ps1:24 
+char:5
++     & "node$exe"  "$based
+ir/node_modules/npm/bin/npm
+-cli.js" $args
++     ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (The  
+   Next Bundle...l be ge   
+ nerated.:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
+Consider trying the new 
+Turbopack analyzer via 
+`next 
+experimental-analyze`.
+
+See https://nextjs.org/docs
+/app/guides/package-bundlin
+g for more information
+
+To run this analysis pass 
+the `--webpack` flag to 
+`next build`
+ΓÜá `images.domains` is 
+deprecated in favor of 
+`images.remotePatterns`. 
+Please update 
+next.config.mjs to protect 
+your application from 
+malicious users.
+ΓÜá Invalid 
+next.config.mjs options 
+detected: 
+ΓÜá     Invalid input at 
+"experimental.cssChunking"
+ΓÜá     Expected boolean, 
+received string at 
+"experimental.cssChunking"
+ΓÜá     Invalid literal 
+value, expected "strict" 
+at 
+"experimental.cssChunking"
+ΓÜá     Unrecognized 
+key(s) in object: 
+'swcMinify'
+ΓÜá See more info here: htt
+ps://nextjs.org/docs/messag
+es/invalid-next-config
+Γû▓ Next.js 16.2.2 (Turbopack)
+- Experiments (use with caution):
+  ┬╖ cssChunking: "loose"
+  ┬╖ optimizePackageImports
+  ┬╖ webVitalsAttribution
+
+  Creating an optimized production build ...
+The Next Bundle Analyzer 
+is not compatible with 
+Turbopack builds, no 
+report will be generated.
+
+Consider trying the new 
+Turbopack analyzer via 
+`next 
+experimental-analyze`.
+
+See https://nextjs.org/docs
+/app/guides/package-bundlin
+g for more information
+
+To run this analysis pass 
+the `--webpack` flag to 
+`next build`
+Γ£ô Compiled successfully in 10.3s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/BlogPage/R
+enderBlocks.tsx:42:80
+Type error: Cannot find 
+namespace 'JSX'.
+
+  [90m40 |[0m ...
+  [90m41 |[0m 
+...[32mg"[0m:
+[31m[1m>[0m [90m42 
+|[0m ...[33madingTag[0m 
+= [32m`h[0m${block.level 
+|| [35m1[0m[32m}`[0m 
+[36mas[0m keyof [33mJSX
+[0m.[33mIntrinsicElements
+[0m;
+  [90m   |[0m            
+                           
+        [31m[1m^[0m
+  [90m43 |[0m ...
+  [90m44 |[0m 
+...[33mdingTag[0m 
+key={index} className=[32m
+"text-[#FFFFFF] 
+text-[22px] leading-[32px] 
+font-bold mb-6...[0m
+  [90m45 |[0m ...{block.c
+hildren?.map((child: any) 
+=> child.text).join([32m""
+[0m)}
+Next.js build worker 
+exited with code: 1 and 
+signal: null

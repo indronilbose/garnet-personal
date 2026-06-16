@@ -1,0 +1,111 @@
+export interface Country {
+  code: string;
+  name: string;
+  dialCode: string;
+  minLength: number;
+  maxLength: number;
+  pattern: RegExp;
+}
+
+export const countries: Country[] = [
+  { code: "AF", name: "Afghanistan", dialCode: "+93", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "AL", name: "Albania", dialCode: "+355", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "DZ", name: "Algeria", dialCode: "+213", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "AD", name: "Andorra", dialCode: "+376", minLength: 6, maxLength: 6, pattern: /^\d{6}$/ },
+  { code: "AO", name: "Angola", dialCode: "+244", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "AR", name: "Argentina", dialCode: "+54", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "AM", name: "Armenia", dialCode: "+374", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "AU", name: "Australia", dialCode: "+61", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "AT", name: "Austria", dialCode: "+43", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "AZ", name: "Azerbaijan", dialCode: "+994", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "BH", name: "Bahrain", dialCode: "+973", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "BD", name: "Bangladesh", dialCode: "+880", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "BE", name: "Belgium", dialCode: "+32", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "BR", name: "Brazil", dialCode: "+55", minLength: 11, maxLength: 11, pattern: /^\d{11}$/ },
+  { code: "BG", name: "Bulgaria", dialCode: "+359", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "KH", name: "Cambodia", dialCode: "+855", minLength: 8, maxLength: 9, pattern: /^\d{8,9}$/ },
+  { code: "CM", name: "Cameroon", dialCode: "+237", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "CA", name: "Canada", dialCode: "+1", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "CL", name: "Chile", dialCode: "+56", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "CN", name: "China", dialCode: "+86", minLength: 11, maxLength: 11, pattern: /^\d{11}$/ },
+  { code: "CO", name: "Colombia", dialCode: "+57", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "HR", name: "Croatia", dialCode: "+385", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "CY", name: "Cyprus", dialCode: "+357", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "CZ", name: "Czech Republic", dialCode: "+420", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "DK", name: "Denmark", dialCode: "+45", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "EG", name: "Egypt", dialCode: "+20", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "EE", name: "Estonia", dialCode: "+372", minLength: 7, maxLength: 8, pattern: /^\d{7,8}$/ },
+  { code: "ET", name: "Ethiopia", dialCode: "+251", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "FI", name: "Finland", dialCode: "+358", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "FR", name: "France", dialCode: "+33", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "GE", name: "Georgia", dialCode: "+995", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "DE", name: "Germany", dialCode: "+49", minLength: 10, maxLength: 11, pattern: /^\d{10,11}$/ },
+  { code: "GH", name: "Ghana", dialCode: "+233", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "GR", name: "Greece", dialCode: "+30", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "HK", name: "Hong Kong", dialCode: "+852", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "HU", name: "Hungary", dialCode: "+36", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "IS", name: "Iceland", dialCode: "+354", minLength: 7, maxLength: 7, pattern: /^\d{7}$/ },
+  { code: "IN", name: "India", dialCode: "+91", minLength: 10, maxLength: 10, pattern: /^[6-9]\d{9}$/ },
+  { code: "ID", name: "Indonesia", dialCode: "+62", minLength: 9, maxLength: 12, pattern: /^\d{9,12}$/ },
+  { code: "IR", name: "Iran", dialCode: "+98", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "IQ", name: "Iraq", dialCode: "+964", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "IE", name: "Ireland", dialCode: "+353", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "IL", name: "Israel", dialCode: "+972", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "IT", name: "Italy", dialCode: "+39", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "JP", name: "Japan", dialCode: "+81", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "JO", name: "Jordan", dialCode: "+962", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "KZ", name: "Kazakhstan", dialCode: "+7", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "KE", name: "Kenya", dialCode: "+254", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "KW", name: "Kuwait", dialCode: "+965", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "LV", name: "Latvia", dialCode: "+371", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "LB", name: "Lebanon", dialCode: "+961", minLength: 7, maxLength: 8, pattern: /^\d{7,8}$/ },
+  { code: "LY", name: "Libya", dialCode: "+218", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "LT", name: "Lithuania", dialCode: "+370", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "LU", name: "Luxembourg", dialCode: "+352", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "MY", name: "Malaysia", dialCode: "+60", minLength: 9, maxLength: 10, pattern: /^\d{9,10}$/ },
+  { code: "MT", name: "Malta", dialCode: "+356", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "MX", name: "Mexico", dialCode: "+52", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "MA", name: "Morocco", dialCode: "+212", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "NP", name: "Nepal", dialCode: "+977", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "NL", name: "Netherlands", dialCode: "+31", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "NZ", name: "New Zealand", dialCode: "+64", minLength: 8, maxLength: 10, pattern: /^\d{8,10}$/ },
+  { code: "NG", name: "Nigeria", dialCode: "+234", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "NO", name: "Norway", dialCode: "+47", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "OM", name: "Oman", dialCode: "+968", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "PK", name: "Pakistan", dialCode: "+92", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "PS", name: "Palestine", dialCode: "+970", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "PH", name: "Philippines", dialCode: "+63", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "PL", name: "Poland", dialCode: "+48", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "PT", name: "Portugal", dialCode: "+351", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "QA", name: "Qatar", dialCode: "+974", minLength: 8, maxLength: 8, pattern: /^\d{8}$/ },
+  { code: "RO", name: "Romania", dialCode: "+40", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "RU", name: "Russia", dialCode: "+7", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "SA", name: "Saudi Arabia", dialCode: "+966", minLength: 9, maxLength: 9, pattern: /^[5]\d{8}$/ },
+  { code: "SG", name: "Singapore", dialCode: "+65", minLength: 8, maxLength: 8, pattern: /^[89]\d{7}$/ },
+  { code: "SK", name: "Slovakia", dialCode: "+421", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "ZA", name: "South Africa", dialCode: "+27", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "KR", name: "South Korea", dialCode: "+82", minLength: 9, maxLength: 10, pattern: /^\d{9,10}$/ },
+  { code: "ES", name: "Spain", dialCode: "+34", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "LK", name: "Sri Lanka", dialCode: "+94", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "SE", name: "Sweden", dialCode: "+46", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "CH", name: "Switzerland", dialCode: "+41", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "TW", name: "Taiwan", dialCode: "+886", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "TH", name: "Thailand", dialCode: "+66", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "TR", name: "Turkey", dialCode: "+90", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "AE", name: "UAE", dialCode: "+971", minLength: 9, maxLength: 9, pattern: /^[5]\d{8}$/ },
+  { code: "UG", name: "Uganda", dialCode: "+256", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "UA", name: "Ukraine", dialCode: "+380", minLength: 9, maxLength: 9, pattern: /^\d{9}$/ },
+  { code: "GB", name: "United Kingdom", dialCode: "+44", minLength: 10, maxLength: 10, pattern: /^[7]\d{9}$/ },
+  { code: "US", name: "United States", dialCode: "+1", minLength: 10, maxLength: 10, pattern: /^\d{10}$/ },
+  { code: "VN", name: "Vietnam", dialCode: "+84", minLength: 9, maxLength: 10, pattern: /^\d{9,10}$/ },
+];
+
+export const getFlagUrl = (code: string) => `https://flagcdn.com/w40/${code.toLowerCase()}.png`;
+
+export const validatePhoneNumber = (phone: string, countryCode: string): boolean => {
+  const country = countries.find((c) => c.code === countryCode);
+  if (!country) return false;
+  const digitsOnly = phone.replace(/\D/g, "");
+  if (digitsOnly.length < country.minLength || digitsOnly.length > country.maxLength) return false;
+  return country.pattern.test(digitsOnly);
+};
