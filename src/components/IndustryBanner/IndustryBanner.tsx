@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Container from "../Container/Container";
 import { PrimaryButton } from "@/components/buttons/PrimaryButton";
+import { parseLineBreaks } from "@/lib/parseLineBreaks";
 
 
 type Props = {
@@ -75,12 +76,12 @@ const IndustryBanner = ({
               "--title-height": titleHeight || "auto" 
             } as React.CSSProperties}
           >
-            {title}
+            {parseLineBreaks(title)}
           </h1>
 
           {subtitle && (
             <p className="text-white/60 mt-3 text-[16px] md:text-[24px] font-normal leading-[1.2] md:leading-[1] tracking-tighter capitalize align-middle">
-              {subtitle}
+              {parseLineBreaks(subtitle)}
             </p>
           )}
 
@@ -91,10 +92,10 @@ const IndustryBanner = ({
               "--description-height": descriptionHeight || "auto" 
             } as React.CSSProperties}
           >
-            {description}
+            {parseLineBreaks(description)}
           </p>
           <p className="text-white/60 text-[16px] md:text-[24px] font-normal leading-[1.2] md:leading-[1] tracking-tighter capitalize align-middle">
-            {description2}
+            {parseLineBreaks(description2)}
           </p>
 
           {metadata && (

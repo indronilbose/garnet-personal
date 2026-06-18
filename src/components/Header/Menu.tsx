@@ -13,6 +13,7 @@ const data = [
   { id: 6, name: "About Us", subMenu: false, path: "/about-us" },
   { id: 1, name: "Services", subMenu: true, path: "/services" },
   { id: 2, name: "Products", subMenu: true, path: "/products" },
+  { id: 10, name: "Compliances", subMenu: true, path: "#" },
   // { id: 3, name: "Solution", subMenu: true, path: "" },
   // { id: 3, name: "Resource", subMenu: true, path: "" },
   { id: 4, name: "Company", subMenu: true, path: "/company/contact-us" },
@@ -141,6 +142,16 @@ const subMenuData = [
   // { id: 18, name: "Team", ref: "Company", path: "/" },
   { id: 41, name: "Careers", ref: "Company", path: "/career" },
 
+  // =============================================================
+  { id: 101, name: "Garnet DORA", ref: "Compliances", path: "#" },
+  { id: 102, name: "Garnet DPDP", ref: "Compliances", path: "#" },
+  { id: 103, name: "Garnet Essential Eight", ref: "Compliances", path: "#" },
+  { id: 104, name: "Garnet GDPR", ref: "Compliances", path: "#" },
+  { id: 105, name: "Garnet ISO27001", ref: "Compliances", path: "#" },
+  { id: 106, name: "Garnet ISO27018", ref: "Compliances", path: "#" },
+  { id: 107, name: "Garnet NIST CSF", ref: "Compliances", path: "#" },
+  { id: 108, name: "Garnet PCI DSS", ref: "Compliances", path: "#" },
+  { id: 109, name: "Garnet SOC2 Type2", ref: "Compliances", path: "#" },
 ];
 
 const Menu = memo(({ setShowSubMenu }: Props) => {

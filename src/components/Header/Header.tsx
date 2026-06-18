@@ -171,7 +171,65 @@ const Header = memo(({
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  const links = navLinks ?? [];
+  const rawLinks = navLinks ?? [];
+  const hasCompliances = rawLinks.some(link => link.label.toLowerCase() === "compliances");
+  
+  let processedLinks = rawLinks.map((link) => {
+    if (link.label.toLowerCase() === "compliances") {
+      return {
+        ...link,
+        isMegaMenu: true,
+        megaMenuTitle: "Compliances",
+        children: [
+          { label: "Garnet DORA", description: "Identity Security for DORA Compliance", href: "/compliances/garnet-dora", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet DPDP", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet Essential Eight", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet GDPR", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet ISO27001", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet ISO27018", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet NIST CSF", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet PCI DSS", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+          { label: "Garnet SOC2 Type2", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        ],
+      };
+    }
+    return link;
+  });
+
+  if (!hasCompliances) {
+    const compliancesLink = {
+      label: "Compliances",
+      href: "#",
+      isMegaMenu: true,
+      megaMenuTitle: "Compliances",
+      children: [
+        { label: "Garnet DORA", description: "Identity Security for DORA Compliance", href: "/compliances/garnet-dora", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet DPDP", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet Essential Eight", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet GDPR", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet ISO27001", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet ISO27018", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet NIST CSF", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet PCI DSS", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+        { label: "Garnet SOC2 Type2", description: "", href: "#", iconName: "GarnetIcon", megaMenuTitle: "Compliances" },
+      ],
+    };
+
+    const insertIndex = processedLinks.findIndex(link =>
+      ["industries", "products"].includes(link.label.toLowerCase())
+    );
+    if (insertIndex !== -1) {
+      processedLinks = [
+        ...processedLinks.slice(0, insertIndex + 1),
+        compliancesLink,
+        ...processedLinks.slice(insertIndex + 1)
+      ];
+    } else {
+      processedLinks.push(compliancesLink);
+    }
+  }
+
+  const links = processedLinks;
 
   const logoSrc = logoUrl ?? "";
 
